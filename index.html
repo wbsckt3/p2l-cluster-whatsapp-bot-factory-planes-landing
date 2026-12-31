@@ -396,6 +396,9 @@
       border: 1px solid var(--line);
       border-left: 5px solid var(--c);
     }
+    .trial { margin: 28px 0; }
+    .trial__title { margin: 0 0 8px; font-family: Sora, sans-serif; font-size: 1.3rem; }
+    .trial__own { margin: 14px 0 0; color: var(--muted); }
     .svc h3 { margin: 0 0 4px; font-family: Sora, sans-serif; font-size: 1rem; }
     .svc p { margin: 0; color: var(--muted); font-size: 0.95rem; }
     @media (max-width: 860px) {
@@ -1070,7 +1073,7 @@
       <div class="wrap">
         <p class="section__tag" data-i18n="sv.tag">Integraciones</p>
         <h2 class="section__title" data-i18n="sv.title">La única plataforma que necesitas para integrar los servicios en el contexto de tu empresa y automatizar tu día a día en WhatsApp</h2>
-        <p class="section__lead" data-i18n="sv.lead">Usa las cuentas que ya tienes o empieza con las del cluster. Cada servicio se enciende como una capacidad de tu plan.</p>
+        <p class="section__lead" data-i18n="sv.lead">Usa las cuentas que ya tienes o empieza 30 días con las de P2L. Cada servicio se enciende como una capacidad de tu plan.</p>
         <div class="svc-grid">
           <article class="svc" style="--c:#181717"><h3>GitHub</h3><p data-i18n="sv.github">El panel de tu empresa, publicado y siempre a la mano.</p></article>
           <article class="svc" style="--c:#0061ff"><h3>Dropbox</h3><p data-i18n="sv.dropbox">Imágenes y documentos que el agente comparte en el chat.</p></article>
@@ -1094,28 +1097,38 @@
           <article class="plan">
             <h3>Free</h3>
             <p class="price">Gratis</p>
-            <p class="desc">Atención al usuario por WhatsApp con 300 respuestas de IA al mes, sobre la SIM compartida de P2L.</p>
+            <p class="desc">Atención al usuario por WhatsApp con 300 respuestas de IA al mes. Conexiones de P2L 30 días, luego las tuyas.</p>
           </article>
           <article class="plan">
             <h3>Starter</h3>
             <p class="price">$149.000 COP / mes</p>
-            <p class="desc">Atención al usuario y 1 agente a elegir, 2.000 respuestas de IA al mes. WhatsApp de P2L 1 mes, luego el tuyo.</p>
+            <p class="desc">Atención al usuario y 1 agente a elegir, 2.000 respuestas de IA al mes. Conexiones de P2L 30 días, luego las tuyas.</p>
           </article>
           <article class="plan">
             <h3>Growth</h3>
             <p class="price">$449.000 COP / mes</p>
-            <p class="desc">Atención al usuario y 2 agentes a elegir, 6.000 respuestas de IA al mes. WhatsApp de P2L 1 mes, luego el tuyo.</p>
+            <p class="desc">Atención al usuario y 2 agentes a elegir, 6.000 respuestas de IA al mes. Conexiones de P2L 30 días, luego las tuyas.</p>
           </article>
           <article class="plan">
             <h3>Business</h3>
             <p class="price">$1.290.000 COP / mes</p>
-            <p class="desc">Atención al usuario, Contable, Language Coach y BDadmin, 25.000 respuestas de IA al mes. WhatsApp de P2L 1 mes, luego el tuyo.</p>
+            <p class="desc">Atención al usuario, Contable, Language Coach y BDadmin, 25.000 respuestas de IA al mes. Conexiones de P2L 30 días, luego las tuyas.</p>
           </article>
           <article class="plan plan--enterprise">
             <h3>Enterprise</h3>
             <p class="price">A convenir</p>
             <p class="desc">Hasta 5 agentes además de Atención al usuario, 2 de ellos desarrollados a tu medida.</p>
           </article>
+        </div>
+        <div class="trial" id="conexiones-compartidas">
+          <h3 class="trial__title" data-i18n="trial.title">30 días con las conexiones MCP de P2L, en todos los planes</h3>
+          <p class="section__lead" data-i18n="trial.lead">También en el gratuito. Tu agente funciona desde el primer día sin que configures nada: usa las cuentas de P2L de WhatsApp e IA de Groq, y las de Dropbox y Geoapify si tu plan las incluye.</p>
+          <div class="svc-grid">
+            <article class="svc" style="--c:#25d366"><h3 data-i18n="trial.d1">Día 1</h3><p data-i18n="trial.d1t">Tu empresa hereda las conexiones de P2L. En tu panel ves que son compartidas y hasta cuándo, sin sus datos.</p></article>
+            <article class="svc" style="--c:#f0a020"><h3 data-i18n="trial.d3">Desde el día 3</h3><p data-i18n="trial.d3t">Tu panel te recuerda qué conexiones te falta poner a nombre de tu empresa y te lleva a cada una.</p></article>
+            <article class="svc" style="--c:#0061ff"><h3 data-i18n="trial.d30">Día 30</h3><p data-i18n="trial.d30t">Terminan las conexiones compartidas. Sin tu propio WhatsApp, el agente deja de atender hasta que lo pongas.</p></article>
+          </div>
+          <p class="trial__own" data-i18n="trial.own">¿Cómo pones las tuyas? En tu panel de empresa abre cada conexión y sigue los pasos: WhatsApp con tu cuenta de Meta, la IA con tu clave de Groq, Dropbox con tu app y los mapas con tu clave de Geoapify. Puedes hacerlo cualquier día.</p>
         </div>
         <div class="agents-list" id="agents-root"></div>
         <div id="epayco-checkout-host" aria-live="polite"></div>
@@ -1194,7 +1207,7 @@
       'enterprise': 'A la medida, contáctanos',
       'ext.github': 'GitHub', 'ext.groq': 'Inferencia IA', 'ext.whatsapp': 'WhatsApp', 'ext.dropbox': 'Dropbox', 'ext.atlas': 'MongoDB', 'ext.geoapify': 'Geoapify',
       'agents.title': 'Los agentes', 'agents.one': 'agente', 'agents.many': 'agentes', 'agents.pick': 'a elegir entre', 'agents.and': 'y',
-      'agents.custom': 'los {n} del catálogo y {x} a tu medida', 'agents.mcp': 'conexiones MCP', 'agents.simShared': 'WhatsApp compartido de P2L', 'agents.simOwn': 'WhatsApp de P2L 1 mes, luego el tuyo',
+      'agents.custom': 'los {n} del catálogo y {x} a tu medida', 'agents.mcp': 'conexiones MCP', 'agents.simOwn': 'WhatsApp de P2L 30 días, luego el tuyo',
       'agents.ai': 'respuestas de IA al mes', 'agents.aiCustom': 'Respuestas de IA a convenir', 'agents.more': 'Todo lo que incluye', 'agents.from': 'Desde', 'agents.all': 'En todos los planes',
       'agent.attention': 'Atención al usuario', 'agent.attention.about': 'Responde los chats de tus clientes',
       'agent.accounting': 'Contable', 'agent.accounting.about': 'Guarda documentos y los lleva al libro contable',
@@ -1203,8 +1216,8 @@
       'item.plans': 'Panel de empresa + landing',
       'item.skill': 'Áreas · skills · agentes itinerantes en WhatsApp',
       'item.liveAssist': 'Asistencia en línea agente IA y/o asesor humano',
-      'item.wabaShared': 'SIM y WABA de P2L, siempre', 'item.wabaOwn': 'SIM y WABA de P2L el primer mes; después, la propia',
-      'item.iaShared': 'Inferencia IA compartida', 'item.iaOwn': 'Inferencia IA propia',
+      'item.wabaOwn': 'SIM y WABA de P2L por 30 días; después, la propia',
+      'item.mcpIa': 'IA', 'item.mcpAnd': ' y ', 'item.mcpOwn': '{x} de P2L por 30 días; después, lo propio',
       'item.chat': 'Conversaciones en WhatsApp',
       'item.analytics': 'Analytics en tiempo real',
       'item.mobility': 'Movilidad, Botón de pánico, Georreferenciación, Geofence',
@@ -1293,7 +1306,16 @@
       'au.flow.p': 'Send reminders, updates or automatic follow-ups based on the conditions you set.',
       'sv.tag': 'Integrations',
       'sv.title': 'The only platform you need to bring your services into your company context and automate your day-to-day on WhatsApp',
-      'sv.lead': 'Use the accounts you already have or start with the cluster ones. Each service turns on as a capability of your plan.',
+      'trial.title': "30 days on P2L's MCP connections, on every plan",
+      'trial.lead': "The free plan too. Your agent works from day one with nothing to set up: it uses P2L's WhatsApp and Groq AI accounts, plus Dropbox and Geoapify if your plan includes them.",
+      'trial.d1': "Day 1",
+      'trial.d1t': "Your company inherits P2L's connections. Your panel shows that they are shared and until when, without their details.",
+      'trial.d3': "From day 3",
+      'trial.d3t': "Your panel reminds you which connections you still have to set up in your company name and takes you to each one.",
+      'trial.d30': "Day 30",
+      'trial.d30t': "The shared connections end. Without your own WhatsApp, the agent stops replying until you add it.",
+      'trial.own': "How do you add yours? In your company panel, open each connection and follow the steps: WhatsApp with your Meta account, AI with your Groq key, Dropbox with your app and maps with your Geoapify key. You can do it any day.",
+      'sv.lead': 'Use the accounts you already have or start with P2L\'s for 30 days. Each service turns on as a capability of your plan.',
       'sv.github': 'Your company panel, published and always at hand.',
       'sv.dropbox': 'Images and documents the agent shares in the chat.',
       'sv.groq': 'Fast AI inference for answers in seconds.',
@@ -1363,7 +1385,7 @@
       'enterprise': 'Custom-built, contact us',
       'ext.github': 'GitHub', 'ext.groq': 'AI inference', 'ext.whatsapp': 'WhatsApp', 'ext.dropbox': 'Dropbox', 'ext.atlas': 'MongoDB', 'ext.geoapify': 'Geoapify',
       'agents.title': 'The agents', 'agents.one': 'agent', 'agents.many': 'agents', 'agents.pick': 'choose from', 'agents.and': 'and',
-      'agents.custom': 'the {n} in the catalog and {x} custom-built', 'agents.mcp': 'MCP connections', 'agents.simShared': 'Shared P2L WhatsApp', 'agents.simOwn': "P2L's WhatsApp for 1 month, then yours",
+      'agents.custom': 'the {n} in the catalog and {x} custom-built', 'agents.mcp': 'MCP connections', 'agents.simOwn': "P2L's WhatsApp for 30 days, then yours",
       'agents.ai': 'AI replies per month', 'agents.aiCustom': 'AI replies to be agreed', 'agents.more': 'Everything included', 'agents.from': 'From', 'agents.all': 'In every plan',
       'agent.attention': 'Customer service', 'agent.attention.about': "Answers your customers' chats",
       'agent.accounting': 'Accounting', 'agent.accounting.about': 'Stores documents and records them in the ledger',
@@ -1372,8 +1394,8 @@
       'item.plans': 'Company panel + landing',
       'item.skill': 'Areas · skills · roaming agents on WhatsApp',
       'item.liveAssist': 'Live assistance: AI agent and/or human advisor',
-      'item.wabaShared': "P2L's SIM and WABA, always", 'item.wabaOwn': "P2L's SIM and WABA for the first month, then your own",
-      'item.iaShared': 'Shared AI inference', 'item.iaOwn': 'Your own AI inference',
+      'item.wabaOwn': "P2L's SIM and WABA for 30 days, then your own",
+      'item.mcpIa': 'AI', 'item.mcpAnd': ' and ', 'item.mcpOwn': "P2L's {x} for 30 days, then your own",
       'item.chat': 'WhatsApp conversations',
       'item.analytics': 'Real-time analytics',
       'item.mobility': 'Mobility, panic button, geolocation, geofence',
@@ -1694,7 +1716,7 @@
   }
   function planFootHtml(p) {
     var ai = planIsEnterprise(p) ? t('agents.aiCustom') : (Number(p.messagesPerMonth) || 0).toLocaleString(lang === 'en' ? 'en-US' : 'es-CO') + ' ' + t('agents.ai');
-    return '<p class="meta">' + esc(t(Number(p.id) === 0 ? 'agents.simShared' : 'agents.simOwn')) + '<br />' + esc(ai) + '</p>';
+    return '<p class="meta">' + esc(t('agents.simOwn')) + '<br />' + esc(ai) + '</p>';
   }
   function planMoreHtml(p) {
     return '<details class="plan-more"><summary>' + esc(t('agents.more')) + '</summary><p class="meta">' + esc(planMetaLine(p)) + '</p>' + planItemsHtml(p) + '</details>';
@@ -1714,10 +1736,14 @@
   function planItemsHtml(p) {
     var ids = PLAN_ITEM_ORDER.slice();
     if (planIsEnterprise(p)) ids.push('extras');
-    /* WhatsApp de P2L: siempre en Gratis, 1 mes en los demás. La IA de P2L va en Gratis y Starter (waOwnership techguard). */
-    var shared = !planIsEnterprise(p) && String(p.waOwnership || '') === 'techguard';
-    var infra = '<li class="is-on"><span class="plan-items__mark" aria-hidden="true">✓</span>' + esc(t(Number(p.id) === 0 ? 'item.wabaShared' : 'item.wabaOwn')) + '</li>' +
-      '<li class="is-on"><span class="plan-items__mark" aria-hidden="true">✓</span>' + esc(t(shared ? 'item.iaShared' : 'item.iaOwn')) + '</li>';
+    /* Conexiones de P2L: 30 días en todos los planes; Dropbox y Geoapify solo si el plan las incluye. */
+    var mark = '<li class="is-on"><span class="plan-items__mark" aria-hidden="true">✓</span>';
+    var shared = [t('item.mcpIa')];
+    if (planFlagOn(p, 'dropbox')) shared.push('Dropbox');
+    if (planFlagOn(p, 'geoapify')) shared.push('Geoapify');
+    var last = shared.pop();
+    var infra = mark + esc(t('item.wabaOwn')) + '</li>' +
+      mark + esc(t('item.mcpOwn').replace('{x}', shared.length ? shared.join(', ') + t('item.mcpAnd') + last : last)) + '</li>';
     return '<ul class="plan-items">' + infra + ids.map(function (id) {
       var on = id === 'extras' ? true : (id === 'plans' ? planFlagOn(p, 'plans') : planFlagOn(p, id));
       return '<li class="' + (on ? 'is-on' : 'is-off') + '"><span class="plan-items__mark" aria-hidden="true">' + (on ? '✓' : '–') + '</span>' + esc(t('item.' + id)) + '</li>';
